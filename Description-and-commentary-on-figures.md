@@ -22,18 +22,38 @@ I would suggest that the figures are presented in the following order:
 6. SCP of Western Europe
 7. CLP of 
 
+# Figures 
 
+## SCP of Scotland 
 ![Scotland, SCP](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_scp_iso.png)
 
-![UK Countries compared with UK overall](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/clp_lattice_uk.png)
+## CLP of Scotland vs UK
 
 ![CLP Scotland vs UK](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/clp_scotland_against_UK.png)
 
-![CLP of Scotland against European Regions](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1900_2010.png)
+## Lattice CLP of Each UK Country against UK overall
 
+![UK Countries compared with UK overall](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/clp_lattice_uk.png)
+
+## SCP of Western Europe overall
+![SCP Western Europe Overall](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/we_overall_scp_iso.png)
+
+## CLP of Scotland Compared with Western Europe
+
+![CLP Scotland vs Western Europe](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/clp_scotland_against_western_europe.png)
+
+## SCP of Different European Regions
 ![SCP of Different European Regions](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/euro_regions_scp_lattice_spectral.png)
 
+## CLP of Scotland compared with different European Regions
+![CLP of Scotland against European Regions from 1900](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1900_2010.png)
 
+## CLP of Scotland compared with different European Regions from 1950 onwards
+![CLP of Scotland against European Regions from 1950](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1900_2010.png)
+
+
+## Annual average differences in log age/sex specific mortality rates between other countries and Scotland from 1900
 ![Log differences over time](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/log_differences_over_time.png)
 
+## Annual average differences in age/sex specific mortality rates between other countries and Scotland from 1900, by year
 ![Differences over time](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/differences_over_time.png)
