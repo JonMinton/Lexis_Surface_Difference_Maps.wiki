@@ -24,3 +24,8 @@ I would suggest that the figures are presented in the following order:
 
 
 ![Scotland, SCP](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_scp_iso.png)
+
+
+![Log differences over time](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/log_differences_over_time.png)
+
+![Differences over time](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/differences_over_time.png)
