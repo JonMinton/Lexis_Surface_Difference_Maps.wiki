@@ -25,6 +25,14 @@ I would suggest that the figures are presented in the following order:
 
 ![Scotland, SCP](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_scp_iso.png)
 
+![UK Countries compared with UK overall](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/clp_lattice_uk.png)
+
+![CLP Scotland vs UK](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/clp_scotland_against_UK.png)
+
+![CLP of Scotland against European Regions](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1900_2010.png)
+
+![SCP of Different European Regions](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/euro_regions_scp_lattice_spectral.png)
+
 
 ![Log differences over time](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/log_differences_over_time.png)
 
