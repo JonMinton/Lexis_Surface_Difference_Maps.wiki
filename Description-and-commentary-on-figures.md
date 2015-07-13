@@ -66,7 +66,9 @@ Despite Northern Ireland's small population, there is also clear evidence within
 ## SCP of Western Europe overall
 ![SCP Western Europe Overall](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/we_overall_scp_iso.png)
 
-Figure XX broadens the comparator region, from the UK, to Western Europe. This 
+Figure XX broadens the comparator region, from the UK, to Western Europe. This means that the total population size is greatly increased, now including the populations of Austria, Belgium, Switzerland, Germany, France, Ireland, Luxembourg and the Netherlands as well as the UK nations. With larger numbers of observations, the 'noisiness' of contiguous cells is reduced, and genuine trends and patterns become easier to see. However, there are some caveats to highlight as well: The comparator may be less representative, less comparable, than when a single other country or smaller group of countries is used. Additionally, not all countries' data are available for the entire period. In particular, data from Germany are only available after the Second World War, introducing a discontinuity to the data as this country's (or these countries') records become included. As Germany was only re-unified in the late 1980s, mortality trends in East Germany, especially, may be unrepresentative of trends and patterns within Western Europe more generally. [PERHAPS RE DO THIS WITH ONLY WEST GERMANY UNTIL REUNIFICATION]
+
+Despite the above caveats, the SCPs show a number of long-term continuous patterns and trends in age-specific mortality rates in the region over time. As with the UK, following particular contour lines which cut through middle age and above, such as the contour lines labelled -1.8, -1.4, and -1.0.
 
 ## CLP of Scotland Compared with Western Europe
 
