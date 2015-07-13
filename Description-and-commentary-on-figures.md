@@ -83,7 +83,7 @@ Also apparent are the rapid reductions in the mortality risks of early adulthood
 ![CLP of Scotland against European Regions from 1900](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1900_2010.png)
 
 ## CLP of Scotland compared with different European Regions from 1950 onwards
-![CLP of Scotland against European Regions from 1950](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1900_2010.png)
+![CLP of Scotland against European Regions from 1950](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1950_2010.png)
 
 
 ## Annual average differences in log age/sex specific mortality rates between other countries and Scotland from 1900
