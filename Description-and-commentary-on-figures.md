@@ -77,7 +77,31 @@ The main difference, however, between relative mortality risks in Scotland compa
 ## SCP of Different European Regions
 ![SCP of Different European Regions](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/euro_regions_scp_lattice_spectral.png)
 
-XXX shows SCPs for each of four mutually exclusive European regions: 
+XXX shows SCPs for each of four mutually exclusive European regions, each comprising between three and 11 countries. Full definitions of the countries included in each of these regions is provided at the end of this document. The data for Eastern European countries do not go back as far as for some countries in other European regions.
+
+Of the four European regions, Eastern Europe is perhaps the most distinct. Whereas the contours associated with mortality rates in older adulthood have trended upwards within Northern, Western and Southern Europe since the 1950s, contour lines over the equivalent sections of the Eastern European Lexis surfaces have tended to be relatively flat and horizontal for females in Eastern Europe, and to have declined slightly for males in Eastern Europe. For males in Eastern Europe, a number of these contours, in particular the -2.6 and -2.4 contour line associated with males in their twenties and thirties, dropped sharply in the late 1980s and early 1990s, whereas comparable contour lines in Western and Northern Europe, in particular the -2.8 contour line, appeared to move upwards at a slightly faster rate over the same years. For young adult Eastern European females similar but smaller effect is evident, in particular by following the contour labelled -3.2, associated with females in their early to mid twenties, however similar effects are not evident at older ages. 
+
+All regions have shown very similar trends in reduced childhood mortality, with additional shades of blues and greens, and associated contour 'chevrons', opening up within the three to 18 years age range from the late 1940s onwards. For the three regions whose data series go back to 1900, there is evidence that childhood mortality rates had been continuing to reduce during the first half of the century, but accelerated in the second half of the Twentieth century. 
+
+
+
+
+## CLP of Scotland compared with different European Regions
+![CLP of Scotland against European Regions from 1900](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1900_2010.png)
+
+## CLP of Scotland compared with different European Regions from 1950 onwards
+![CLP of Scotland against European Regions from 1950](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1950_2010.png)
+
+
+## Annual average differences in log age/sex specific mortality rates between other countries and Scotland from 1900
+![Log differences over time](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/log_differences_over_time.png)
+
+## Annual average differences in age/sex specific mortality rates between other countries and Scotland from 1900, by year
+![Differences over time](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/differences_over_time.png)
+
+# Appendix
+
+## Appendix A : Definition of Regions 
 
 * Western Europe:
  * Austria
@@ -113,17 +137,3 @@ XXX shows SCPs for each of four mutually exclusive European regions:
  * Poland
  * Ukraine
  * Belarus
-
-
-## CLP of Scotland compared with different European Regions
-![CLP of Scotland against European Regions from 1900](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1900_2010.png)
-
-## CLP of Scotland compared with different European Regions from 1950 onwards
-![CLP of Scotland against European Regions from 1950](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1950_2010.png)
-
-
-## Annual average differences in log age/sex specific mortality rates between other countries and Scotland from 1900
-![Log differences over time](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/log_differences_over_time.png)
-
-## Annual average differences in age/sex specific mortality rates between other countries and Scotland from 1900, by year
-![Differences over time](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/differences_over_time.png)
