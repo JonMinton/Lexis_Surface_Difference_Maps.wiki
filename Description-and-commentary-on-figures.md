@@ -80,17 +80,39 @@ The main difference, however, between relative mortality risks in Scotland compa
 XXX shows SCPs for each of four mutually exclusive European regions: 
 
 * Western Europe:
-** Austria
-** Belgium
-** Switzerland
-** Germany 
-** France
-** Northern Ireland
-** Scotland  
-** England & Wales
-** Ireland
-** Luxembourg
-** Netherlands 
+ * Austria
+ * Belgium
+ * Switzerland
+ * Germany 
+ * France
+ * Northern Ireland
+ * Scotland  
+ * England & Wales
+ * Ireland
+ * Luxembourg
+ * Netherlands 
+
+* Northern Europe
+ * Denmark
+ * Sweden
+ * Finland
+ * Norway
+ * Iceland
+
+* Southern Europe
+ * Spain
+ * Portugal
+ * Italy
+
+* Eastern Europe
+ * Estonia
+ * Lithuania
+ * Latvia
+ * Slovenia
+ * Slovakia
+ * Poland
+ * Ukraine
+ * Belarus
 
 
 ## CLP of Scotland compared with different European Regions
