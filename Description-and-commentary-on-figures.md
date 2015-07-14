@@ -77,7 +77,21 @@ The main difference, however, between relative mortality risks in Scotland compa
 ## SCP of Different European Regions
 ![SCP of Different European Regions](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/euro_regions_scp_lattice_spectral.png)
 
-...
+XXX shows SCPs for each of four mutually exclusive European regions: 
+
+* Western Europe:
+** Austria
+** Belgium
+** Switzerland
+** Germany 
+** France
+** Northern Ireland
+** Scotland  
+** England & Wales
+** Ireland
+** Luxembourg
+** Netherlands 
+
 
 ## CLP of Scotland compared with different European Regions
 ![CLP of Scotland against European Regions from 1900](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/scotland_compared_with_euro_regions_clp_lattice_1900_2010.png)
