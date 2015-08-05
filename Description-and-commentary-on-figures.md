@@ -25,7 +25,7 @@ The images are complex and contain a lot of information. To begin, we initially 
 
 Trends and patterns in childhood, and in early adulthood, are dissimilar to those at older ages. Scotland (like most other affluent countries) has experience large improvements (i.e. decline) in mortality rates from the 1950s onwards. There are marked differences between males and females, where this improvement has been more pronounced in females and has also extended further into early adulthood for females as well.
 
-Within the male Lexis surface, the effects of both World Wars can be seen. For example, in the early 1940s, there is a clear change in the general improvements in mortality rates over time with contour lines rapidly changing. Through Figure 1, we can see that the effect of World War II was to raise the mortality risk for males in their early twenties to a level otherwise associated with males in their mid forties. A similar but much smaller age-specific period effect occurred for females too, but the additional mortality rate for young adults was not large enough to generate an additional contour line. (If more contour lines, spaced less far apart, were presented then a similar (but less pronounced pattern) would appear in the female Lexis surface as well.) A similar drop (or increase in mortality risk) is also seen at the time of World War I.
+Within the male Lexis surface, the effects of both World Wars can be seen. For example, in the early 1940s, there is a clear change in the general improvements in mortality rates over time with contour lines rapidly changing. Through Figure 1, we can see that the effect of World War II was to raise the mortality risk for males in their early twenties to a level otherwise associated with males in their mid forties. A similar but much smaller age-specific period effect occurred for females too, but the additional mortality rate for young adults was not large enough to generate an additional contour line. (If more contour lines, spaced less far apart, were presented then a similar, but less pronounced, pattern would appear in the female Lexis surface as well.) A similar drop, or increase in mortality risk, is also seen at the time of World War I.
 
 
 ## CLP of Scotland vs UK
@@ -148,36 +148,36 @@ Figure 9 presents evidence that Scotland's position relative to the Northern, We
 ## Appendix A : Definition of Regions 
 
 * Western Europe:
- * Austria
- * Belgium
- * Switzerland
- * Germany 
- * France
- * Northern Ireland
- * Scotland  
- * England & Wales
- * Ireland
- * Luxembourg
- * Netherlands 
+ * Austria (AUT)
+ * Belgium (BEL)
+ * Switzerland (CHE)
+ * Germany (DEUT)
+ * France (FRATNP)
+ * Northern Ireland (GBR_NIR)
+ * Scotland  (GBR_SCO)
+ * England & Wales (GBRTENW)
+ * Ireland (IRL)
+ * Luxembourg (LUX)
+ * Netherlands (NLD)
 
 * Northern Europe
- * Denmark
- * Sweden
- * Finland
- * Norway
- * Iceland
+ * Denmark (DNK)
+ * Sweden (SWE)
+ * Finland (FIN) 
+ * Norway (NOR)
+ * Iceland (ISL)
 
 * Southern Europe
- * Spain
- * Portugal
- * Italy
+ * Spain (ESP) 
+ * Portugal (PRT)
+ * Italy (ITA)
 
 * Eastern Europe
- * Estonia
- * Lithuania
- * Latvia
- * Slovenia
- * Slovakia
- * Poland
- * Ukraine
- * Belarus
+ * Estonia (EST) 
+ * Lithuania (LTU)
+ * Latvia (LVA)
+ * Slovenia (SVN)
+ * Slovakia (SVK)
+ * Poland (POL)
+ * Ukraine (UKR)
+ * Belarus (BLR)
