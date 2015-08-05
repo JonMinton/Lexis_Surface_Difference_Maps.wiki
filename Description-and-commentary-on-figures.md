@@ -88,7 +88,7 @@ Following the Second World War, mortality rates in Scotland in childhood appear 
 
 The main difference, however, between relative mortality risks in Scotland compared with Western Europe overall, has been a slight but persistent disadvantage from around the age of fifty years, a relative risk that appears to have been slightly greater for females than for males. 
 
-_Re bands at the start and end of WW2. How was country of determined for active service personnel? Could this be an administrative effect e.g. Scottish personal operating overseas or from English bases. _
+__Re bands at the start and end of WW2. How was country of determined for active service personnel? Could this be an administrative effect e.g. Scottish personal operating overseas or from English bases. __
 
 ## SCP of Different European Regions
 ![SCP of Different European Regions](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/euro_regions_scp_lattice_spectral.png)
