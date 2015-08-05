@@ -74,6 +74,8 @@ Despite the above caveats, the SCPs show a number of long-term continuous patter
 
 Also apparent are the rapid reductions in the mortality risks of early adulthood for both males and females after the Second World War, trends that are perhaps most apparent by looking at the contour lines labelled -2.6, corresponding to around a 0.3% risk of dying in the next year. These contours rose rapidly to older ages for both sexes: in 1930 this contour intersected males aged around 17 years old, and by the year 2000 it had moved to the early forties; similarly for females the contour intersected with the age of 16 years old in 1930, and around 48 years old in 2000. Figure 4 clearly shows that childhood mortality rates in Western Europe are now at historically unprecedented low levels. The degree of change in the contour line values during these ages over time does not appear to be slowing, suggesting that further reductions in childhood mortality may continue over the following decades.  
 
+_What is the year that German data becomes available and without Germany would we see such as steep improvement in 1945 particularly for  women. Where the change -2.6 line seems to indicate a change from pre-war trends. Civilian benefits from post war technology is a possibility ? - Richard_
+
 ## CLP of Scotland Compared with Western Europe
 
 ![CLP Scotland vs Western Europe](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/clp_scotland_against_western_europe.png)
