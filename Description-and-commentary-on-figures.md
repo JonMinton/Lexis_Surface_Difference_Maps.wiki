@@ -61,6 +61,8 @@ The most interesting comparison here may be Northern Ireland, which with a popul
 
 Despite Northern Ireland's small population, there is also clear evidence within the male CLP for Northern Ireland of excess mortality due to The Troubles, with clear patches of excess mortality associated with adults in the 20-40 year range, beginning in the early 1970s, abating slightly in the 1990s, but to some extent persisting to 2010. The darker vertical bands associated with 1971 and 1972 indicate these were particular bad years for young adult male mortality in Northern Ireland. The contrast between male and females in Northern Ireland since the 1970s is stark, with females born from this period experiencing, if anything, lower mortality rates than females of the same age in the UK as a whole. This pattern for females contrasts to Scotland, where the lower mortality rates extend further into adulthood than in Scotland.
 
+___There may also be be an Irish war of Independence effect in 1921 for men, perhaps more interestingly there is a higher risk for women which continues up to 1940. Or am I trying to read too much into it? -Richard  ___
+
 ## SCP of Western Europe overall
 ![SCP Western Europe Overall](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/we_overall_scp_iso.png)
 
