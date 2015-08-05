@@ -117,8 +117,6 @@ As the differences shown by the CLPS are differences in log values, and absolute
 
 **Figure 8:** The average difference in all log age- and sex-specific mortality rates for Scotland by year compared to different regions of reference countries.
 
-**JON - can we have a list of the three digit versions of country names next to their position in Appendix A as a reference point e.g. what is CHE? I initially thought it was Chelsea, but I feel that is more because of missing the football season**
-
 An overall difference in a life expectancy results from the accumulated differences in mortality risks at all ages. Although the differences in annual mortality risks may be small at any single age, over the life course they can amount to substantial differences due to the way these small disadvantages and advantages accumulate. 
 
 Figure 8 shows how, for each year from 1950 to 2010, the mean difference in age and sex specific log mortality rates in Scotland compares with 24 other countries in six different regions, including the rest of the UK as one region, and other Anglophone countries as another 'region' (**Appendix A/B???**). This means that, unlike in the previous figures, the regions are not mutually exclusive. Differences above the zero line indicate that the average difference in log mortality rates is higher in Scotland than in the comparator country (and vice versa). 
