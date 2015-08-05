@@ -74,7 +74,7 @@ Despite the above caveats, the SCPs show a number of long-term continuous patter
 
 Also apparent are the rapid reductions in the mortality risks of early adulthood for both males and females after the Second World War, trends that are perhaps most apparent by looking at the contour lines labelled -2.6, corresponding to around a 0.3% risk of dying in the next year. These contours rose rapidly to older ages for both sexes: in 1930 this contour intersected males aged around 17 years old, and by the year 2000 it had moved to the early forties; similarly for females the contour intersected with the age of 16 years old in 1930, and around 48 years old in 2000. Figure 4 clearly shows that childhood mortality rates in Western Europe are now at historically unprecedented low levels. The degree of change in the contour line values during these ages over time does not appear to be slowing, suggesting that further reductions in childhood mortality may continue over the following decades.  
 
-_What is the year that German data becomes available? and without Germany would we see such as steep improvement in 1945 particularly for  women? Where the change -2.6 line seems to indicate a change from pre-war trends. Civilian benefits from post war technology is a possibility ? - Richard_
+_What is the year that German data becomes available? and without Germany would we see such as steep improvement in 1945 particularly for  women? Where the change -2.6 line seems to indicate a change from pre-war trends. Civilian benefits from post war technology is a possibility ? - Richard Now looked at figure 6 and occurs for Northern and Southern Europe separately so it would appear not to be to with German data. _
 
 ## CLP of Scotland Compared with Western Europe
 
@@ -88,7 +88,7 @@ Following the Second World War, mortality rates in Scotland in childhood appear 
 
 The main difference, however, between relative mortality risks in Scotland compared with Western Europe overall, has been a slight but persistent disadvantage from around the age of fifty years, a relative risk that appears to have been slightly greater for females than for males. 
 
-__Re bands at the start and end of WW2. How was country of determined for active service personnel? Could this be an administrative effect e.g. Scottish personal operating overseas or from English bases. __
+_Re bands at the start and end of WW2. How was country of determined for active service personnel? Could this be an administrative effect e.g. Scottish personal operating overseas or from English bases. _
 
 ## SCP of Different European Regions
 ![SCP of Different European Regions](https://github.com/JonMinton/Lexis_Surface_Difference_Maps/blob/master/figures/scotland_in_context/euro_regions_scp_lattice_spectral.png)
