@@ -1,6 +1,8 @@
-# Comparing mortality in Scotland to elsewhere in Europe: examining age, period and cohort effects using co-plots and contour plots 
+# Abstract
 
-# Background
+# Introduction
+
+## Background
 
 Mortality rates in Scotland, in common with most of the rest of Europe, have improved substantially since the 1850s. Although life expectancy has improved steadily since the end of World War II (WWII), they have improved more slowly in Scotland than in the rest of western and central Europe such that by 2010 it ranked lowest.  Much of this more modest improvement can be attributed to higher mortality from cardiovascular disease, cancer and respiratory disease amongst older adults; and to substantial rises in absolute and relative terms from the 1980s onwards for alcohol- and drug-related deaths, suicide and violence amongst younger adults.
 
@@ -16,6 +18,8 @@ Within Scotland, the four mortality phenomena (lagging life expectancy improveme
 **I think we need a bit stronger justification for the paper – which I don’t think we have clearly articulated even with our email and phone conversations. Not that I can think right now (so Im not much better!) Anymore thoughts?**
 
 **And from FP – I think one possible justification is visualising why Scotland has slipped behind other “western” European countries since 1950 (where I would start the plots – taking longer perspective will dilute more subtle post World War II trends)  as Gerry’s sick man paper found. Is the trend for younger (20 to 40)  age mortality unique to Scotland (i.e. for this group does Scotland’s relative position get worse). This also builds on Campbell’s England comparison paper. I would compare every country separately to Scotland rather than use aggregations of countries or use best mortality rates at each age in each country that year (by sex) to create a best country. Aggregations will tend to mask stuff]. **
+
+_JM: I agree about justification: We use this approach to be able to very carefully localise 'where' (at which ages and in which years) Scottish trends fall behind trends in other affluent world countries._
 
 _JM: I think I've adopted a mix of these two approaches: comparing with individual countries, and with broader regions. In some ways we've got an iterated nesting approach: Scotland in the UK, Scotland in Western Europe, Scotland in Europe. Within the appendix it would be very easy to have figures showing how Scotland compares with each and every country. The last two figures basically present summaries of the effect of doing these. I think it would be too easy to be accused of cherry picking comparators, unfairly, if we just stick to country A vs country B_
 
@@ -173,6 +177,8 @@ This figure shows how, on average, log mortality rates for different ages and ge
 Figure 9, showing average differences in age and sex specific mortality rates, rather than log mortality rates as in Figure 8, is a clearer indication of how average relative advantages in Scotland compared with the comparator countries 'add up' to overall differences in longevity. Differences in infancy and mortality at older ages are therefore more important in determining the relative position of Scotland compared with these other countries in this plot. 
 
 Figure 9 presents evidence that Scotland's position relative to the Northern, Western and Southern European nations, UK and other anglophone countries, has been persistently worse throughout the period. Despite this, the average mortality rates of Scotland compared to these countries have converged over time, demonstrating some relative improvement in Scotland. Only compared to Eastern European countries does Scotland's comparative average age/sex specific mortality rate look favourable, representing the collapse of the Soviet Union. Within the regions, there has also been marked convergence and reduced heterogeneity of patterns for individual countries, apart from in Eastern Europe. 
+
+
 
 
 # Appendix
