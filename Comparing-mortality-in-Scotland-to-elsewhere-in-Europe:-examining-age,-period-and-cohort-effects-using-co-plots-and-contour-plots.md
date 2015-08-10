@@ -179,6 +179,17 @@ Figure 9, showing average differences in age and sex specific mortality rates, r
 Figure 9 presents evidence that Scotland's position relative to the Northern, Western and Southern European nations, UK and other anglophone countries, has been persistently worse throughout the period. Despite this, the average mortality rates of Scotland compared to these countries have converged over time, demonstrating some relative improvement in Scotland. Only compared to Eastern European countries does Scotland's comparative average age/sex specific mortality rate look favourable, representing the collapse of the Soviet Union. Within the regions, there has also been marked convergence and reduced heterogeneity of patterns for individual countries, apart from in Eastern Europe. 
 
 
+#Discussion
+
+## Principal findings
+
+##Comparison with other studies 
+
+##Strengths and weaknesses
+
+##Interpretation and implications
+
+##Unanswered questions and future research
 
 
 # Appendix
