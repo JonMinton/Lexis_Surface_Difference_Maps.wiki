@@ -224,10 +224,19 @@ _Given potential space effects I am not sure I would place much emphasis on East
 * Very large amounts of data presented. Less dependence on summary stats which risk hiding the locus of differences. 
 * Looking at a wide range of comparator regions, including nested comparisons: Scotland in UK; UK in Western Europe; Western Europe in Europe; Europe in Affluent World
 * Deaths at different ages tend to be due to different causes, such as chronic non-communicable diseases like CVD in earlier old age, cancers at older old age, and deaths from external causes in early adulthood. Even without knowing cause specific mortality precisely the presentation of specific mortality rates at different single ages provides strong clues as to what health issues affect populations in one country more than in other countries/regions, and so suggests where further investigations into cause-specific differences should be focused. (For example, deaths from external causes in young adult populations seems to have been likely explanation in Northern Ireland due to the Troubles, and similar issues may affect USA today.)
+* Visualisation enables presentation of vast amounts of information and may identify cohort effects where, regression based techniques would struggle or dubious assumptions. 
+* Use of Shaded Contour plots look at overall changes and comparative level plots changes relative changes. However hard to look at both at once. 
+
+
 
 ### Weaknesses
 * data limitations. Not all countries available in HMD. For example Greece is not in HMD and is important when thinking about 'Southern Europe' as a region. 
 * Cause specific mortality data are not available within the HMD, and would not be available/coded to the same level of consistency as all cause mortality (changing standards, coding schemes, quality of cause of death coding over time and between countries). 
+* In consistencies both between and within countries over how mortality rates were defined. For example, Some countries included military deaths during the WWII and others did not. 
+* Country boundaries and populations have changed over time. 
+* Scotland relatively small sample size so at some ages to results are noisy.
+* Mortality is a relatively insensitive indicator during young adult and possibly mid-life. As such there may be Latent cohort effects in early and later life that do not emerge, but might be observable for more sensitive indicators for these ages such as smoking or alcohol consumption. 
+
 ##Interpretation and implications
 * Main contributions to overall difference in e0 are due to infant mortality trends and mortality trends at old age, because these are the ages at which mortality risks are highest in absolute terms. 
 * A massive set of potential comparisons between countries and regions - both a strength, research opportunity and limitation. It is important that these analyses are combined with a clear idea of what we want to explore and understand, as otherwise it is possible to get overwhelmed by the number of possible comparators that can be made. 
