@@ -194,6 +194,22 @@ Figure 9 presents evidence that Scotland's position relative to the Northern, We
 
 
 ## Principal findings
+_Somewhat in order of importance rather than novelty_ 
+
+_May be helpful to frame discussion in age, period and cohort effects._
+
+_In part duplicating what Jon? has already written._ 
+ 
+* Key results for Scotland's disadvantage
+1. A persistent  post war mortality disadvantage  compared to most European regions, and for the whole period (Northern Europe) for women (35+) men (40+) _Age effect_
+2. Late80s/Mid 90s mortality disadvantage for men and women and Scotland compared to all of Europe _age period specific effect?_
+3. Not Novel finding but changes have been in the context of overall improvements in Europe with Scotland having slower improvements but note that since about 1990 Mortality rates for people in 20s have **increased**
+3. A long term historical disadvantage relative to the UK 
+4. Somewhat speculatively there may be a cohort effect of disadvantage for cohorts born following WWI  Relative to the UK (Both Genders) and Northern European women appear disadvantaged with respect to mortality. 
+5. Exception to Scottish disadvantage include older age groups at start of 20th Century, and mortality for girls (since 1960s) and Boys (since 1980s)likely to _age and period specific?_
+6. I Might emphasis worse than Anglophone countries except US.
+
+_Given potential space effects I am not sure I would place much emphasis on Eastern Europe as that is a different story _
 
 ##Comparison with other studies 
 * The Campbell paper - what this adds to that. 
