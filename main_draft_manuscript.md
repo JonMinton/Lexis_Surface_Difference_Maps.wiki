@@ -240,6 +240,9 @@ _Given potential space effects I am not sure I would place much emphasis on East
 ##Interpretation and implications
 * Main contributions to overall difference in e0 are due to infant mortality trends and mortality trends at old age, because these are the ages at which mortality risks are highest in absolute terms. 
 * A massive set of potential comparisons between countries and regions - both a strength, research opportunity and limitation. It is important that these analyses are combined with a clear idea of what we want to explore and understand, as otherwise it is possible to get overwhelmed by the number of possible comparators that can be made. 
+* Long term disadvantage at older ages,which when compared to the Northern European region, reflects a persistent disadvantage in old age despite dramatic social, cultural and economic changes during these periods. As consequences causes and interventions are likely to be very hard resolve.  
+* The rise in male mortality at younger ages (and indeed any rise in mortality) should be considered a scandalous failure of government policy. _To what extent could this be explained by selective migration?_ 
+* Comparisons between Scotland and other European Regions is more informative than Scotland and the UK alone, allowing not only identification of mortality advantages and disadvantages that would not otherwise be identifiable but also enables robust sensitive analysis where differences could potentially due to methodological differences and changing composition of comparator countries. 
 
 ##Unanswered questions and future research
 * Broader questions about mortality rate convergence and divergence
